@@ -1,0 +1,5 @@
+n=int(input())
+a=set(map(int,input().split()))
+b=list(a)
+b.sort()
+print(b[-2])
